@@ -1,0 +1,42 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: fac642d3992331f4f9cc17984c4d5cdd
+      size: 870
+    outs:
+    - path: download/pria_prospective.csv.gz
+      hash: md5
+      md5: 874559a45bb0b38c11f06d1c0aef2767
+      size: 1575885
+    - path: download/pria_rmi_cv.tar.gz
+      hash: md5
+      md5: d08574d9a9de52fb4581935b265d55fe
+      size: 6717531
+    - path: download/pria_rmi_pcba_cv.tar.gz
+      hash: md5
+      md5: 2c2d94f819754cd50a09a387cc9a60b8
+      size: 56738564
+  build:
+    cmd: python stages/02_build.py
+    deps:
+    - path: download/pria_prospective.csv.gz
+      hash: md5
+      md5: 874559a45bb0b38c11f06d1c0aef2767
+      size: 1575885
+    - path: download/pria_rmi_cv.tar.gz
+      hash: md5
+      md5: d08574d9a9de52fb4581935b265d55fe
+      size: 6717531
+    - path: stages/02_build.py
+      hash: md5
+      md5: 69612b7036c34ec94cc03e4e9845a308
+      size: 3567
+    outs:
+    - path: brick/data.parquet
+      hash: md5
+      md5: 735b964e822a450b28d85863fd10cdda
+      size: 3386742

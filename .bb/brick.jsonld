@@ -1,0 +1,28 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "@type": "dcat:Dataset",
+  "name": "virtual-screening-benchmark-zenodo",
+  "description": "Standardized datasets for PriA-SSB and RMI-FANCM virtual screening benchmarks. Includes prospective validation data and retrospective cross-validation sets with SMILES, inhibition percentages, and active/inactive labels.",
+  "keywords": ["virtual screening", "drug discovery", "PriA-SSB", "RMI-FANCM", "bioassay", "benchmarking"],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateCreated": "2026-01-29",
+  "version": "1.0.0",
+  "creator": {"@type": "Organization", "name": "BioBricks.ai"},
+  "distribution": [{
+    "@type": "dcat:Distribution",
+    "name": "data.parquet",
+    "contentUrl": "brick/data.parquet",
+    "encodingFormat": "application/x-parquet"
+  }],
+  "measurementTechnique": "Fluorescence Polarization",
+  "variableMeasured": [
+    {"@type": "PropertyValue", "name": "Percent Inhibition"},
+    {"@type": "PropertyValue", "name": "Activity Label"}
+  ]
+}

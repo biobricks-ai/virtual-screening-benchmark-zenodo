@@ -1,0 +1,18 @@
+stages:
+  download:
+    cmd: python stages/01_download.py
+    deps:
+      - stages/01_download.py
+    outs:
+      - download/pria_prospective.csv.gz
+      - download/pria_rmi_cv.tar.gz
+      - download/pria_rmi_pcba_cv.tar.gz
+
+  build:
+    cmd: python stages/02_build.py
+    deps:
+      - stages/02_build.py
+      - download/pria_prospective.csv.gz
+      - download/pria_rmi_cv.tar.gz
+    outs:
+      - brick/data.parquet

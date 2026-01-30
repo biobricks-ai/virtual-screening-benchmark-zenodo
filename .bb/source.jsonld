@@ -1,0 +1,10 @@
+{
+  "@context": {"@vocab": "https://schema.org/", "dcterms": "http://purl.org/dc/terms/"},
+  "@type": "DataDownload",
+  "name": "Datasets for practical model selection for prospective virtual screening",
+  "url": "https://zenodo.org/record/1411506",
+  "dateAccessed": "2026-01-29",
+  "dcterms:source": "Zenodo",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "Datasets for practical model selection for prospective virtual screening. (2018). Zenodo. https://doi.org/10.5281/zenodo.1411506"
+}

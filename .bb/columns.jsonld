@@ -1,0 +1,59 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "columns": [
+    {
+      "name": "compound_id",
+      "@type": "Text",
+      "description": "Compound Identifier (e.g., SMSSF-XXXXXXX)",
+      "dataType": "string"
+    },
+    {
+      "name": "smiles",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string representing the molecular structure",
+      "dataType": "string"
+    },
+    {
+      "name": "pria_retest_active",
+      "@type": "obo:OBI_0001185",
+      "description": "Binary activity label for PriA-SSB retest (0=inactive, 1=active)",
+      "dataType": "integer"
+    },
+    {
+      "name": "pria_inhibition_pct",
+      "@type": "obo:BAO_0000208",
+      "description": "Percent inhibition for PriA-SSB",
+      "unitCode": "%",
+      "dataType": "float"
+    },
+    {
+      "name": "source",
+      "@type": "Text",
+      "description": "Source file or split (prospective vs retrospective)",
+      "dataType": "string"
+    },
+    {
+      "name": "pria_fp_value",
+      "@type": "obo:BAO_0000183",
+      "description": "Raw Fluorescence Polarization value for PriA-SSB",
+      "dataType": "float"
+    },
+    {
+      "name": "rmi_active",
+      "@type": "obo:OBI_0001185",
+      "description": "Binary activity label for RMI-FANCM",
+      "dataType": "integer"
+    },
+    {
+      "name": "rmi_inhibition_pct",
+      "@type": "obo:BAO_0000208",
+      "description": "Percent inhibition for RMI-FANCM",
+      "unitCode": "%",
+      "dataType": "float"
+    }
+  ]
+}
